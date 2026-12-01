@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+
+# Raw downloaded dataset
+data/raw/*.zip
+data/raw/*
+
+# Generated sequence arrays
+data/processed/*.npz
+
+# Temporary files
+*.log
